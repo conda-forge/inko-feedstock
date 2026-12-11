@@ -1,5 +1,5 @@
 context:
-  version: "0.21.1"
+  version: "0.22.0"
 
 package:
   name: inko
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/inko-lang/inko/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 6d73f93a7331ef9111d7bf8a3665059ccda25a33a6f2bd723a7aa2ab83b22259
+  sha256: 8e5c0428d7cc91fb7daf9b8213d7459044ebf343da7a418369b88080f7d5ce9d
 
 build:
   number: 0
